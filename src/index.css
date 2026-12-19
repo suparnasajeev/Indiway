@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Noto+Serif+Oriya:wght@400..700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Puritan:ital,wght@0,400;0,700;1,400;1,700&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: "Noto Serif Oriya";
+}
+
+@import "tailwindcss";
+
+body{
+    margin:0;
+    background:#fafafa;
+}
+
+.hero-bg{
+
+    background-size:cover;
+    background-position:center;
+}
+
+.overlay{
+    background:rgba(255,255,255,0.75);
+    backdrop-filter:blur(5px);
+}
+
+.gold-btn{
+    background:#b9974f;
+    color:white;
+    transition:0.3s;
+}
+
+.gold-btn:hover{
+    background:#94763a;
+}
+
+.product-card{
+    transition:0.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-8px);
+}
+
+html{
+     scroll-behavior:smooth;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+.input{
+    border:1px solid #d1d5db;
+    padding:12px;
+    border-radius:12px;
+    width:100%;
+    outline:none;
+}
+
+.input:focus{
+    border-color:#1d4ed8;
+}
